@@ -11,3 +11,4 @@ The philosophy is simple.
 
 3. Plot your results!
 
+Further details will be posted soon.
